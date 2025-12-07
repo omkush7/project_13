@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TastyBite Recipe Blog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fff8ea;
+        }
+
+        header {
+            background: #ff7043;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #ffd6c9;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            color: #bf360c;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section {
+            background: white;
+            border: 1px solid #ffc2a8;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #bf360c;
+            margin-top: 0;
+        }
+
+        /* Recipe List */
+        .recipe {
+            border-bottom: 1px solid #ffccb8;
+            padding: 10px 0;
+        }
+
+        .recipe:last-child {
+            border-bottom: none;
+        }
+
+        .recipe-title {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .star {
+            color: gold;
+            font-size: 16px;
+        }
+
+        /* Search Box */
+        #search-box {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ffab91;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        /* Submit Recipe Form */
+        form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ffab91;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #ff7043;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #d84315;
+        }
+
+        footer {
+            background: #ff7043;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .small-note {
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>TastyBite Recipe Blog</h1>
+        <p>Explore, Cook & Share Delicious Recipes 🍜🍕🍰</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#browse">Browse Recipes</a>
+        <a href="#submit">Submit Recipe</a>
+        <a href="#rating">Top Rated</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SEARCH + BROWSE SECTION -->
+        <section id="browse">
+            <h2>🔍 Browse Recipes</h2>
+
+            <input type="text" id="search-box" placeholder="Search recipes... (Just a demo box)">
+            
+            <div class="recipe">
+                <span class="recipe-title">Paneer Butter Masala</span><br>
+                ⭐⭐⭐⭐⭐ <span class="star">★★★★★</span>
+                <p>Creamy tomato-based curry with soft paneer cubes.</p>
+            </div>
+
+            <div class="recipe">
+                <span class="recipe-title">Chocolate Lava Cake</span><br>
+                ⭐⭐⭐⭐ <span class="star">★★★★☆</span>
+                <p>Hot gooey chocolate dessert served fresh.</p>
+            </div>
+
+            <div class="recipe">
+                <span class="recipe-title">Veg Biryani</span><br>
+                ⭐⭐⭐⭐⭐ <span class="star">★★★★★</span>
+                <p>Spicy flavored rice mixed with vegetables & aroma.</p>
+            </div>
+
+            <div class="recipe">
+                <span class="recipe-title">Masala Dosa</span><br>
+                ⭐⭐⭐⭐ <span class="star">★★★★☆</span>
+                <p>South-Indian crispy dosa filled with potato masala.</p>
+            </div>
+        </section>
+
+        <!-- SUBMIT RECIPE SECTION -->
+        <section id="submit">
+            <h2>📝 Submit Your Recipe</h2>
+            <p>Share your secret recipe with others!</p>
+
+            <form>
+                <label>Your Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Recipe Name</label>
+                <input type="text" placeholder="Enter recipe name" required>
+
+                <label>Ingredients</label>
+                <textarea rows="4" placeholder="List ingredients..." required></textarea>
+
+                <label>Steps</label>
+                <textarea rows="4" placeholder="Write steps to prepare..." required></textarea>
+                
+                <label>Rate Your Recipe</label>
+                <input type="number" min="1" max="5" placeholder="Enter rating (1-5)" required>
+
+                <button type="submit">Submit Recipe</button>
+            </form>
+
+            <p class="small-note">*This form is for demo purpose only (does not submit data).</p>
+        </section>
+
+        <!-- TOP RATED SECTION -->
+        <section id="rating">
+            <h2>🏆 Top Rated Recipes</h2>
+            <ul>
+                <li>Paneer Butter Masala ⭐⭐⭐⭐⭐</li>
+                <li>Veg Biryani ⭐⭐⭐⭐⭐</li>
+                <li>Chocolate Lava Cake ⭐⭐⭐⭐☆</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 TastyBite Recipe Blog | Student Project | Made with ❤️
+    </footer>
+
+</body>
+</html>
